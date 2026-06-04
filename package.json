@@ -1,0 +1,24 @@
+{
+  "name": "project1",
+  "version": "1.0.0",
+  "description": "jwt nodejs react",
+  "license": "ISC",
+  "author": "tu nguyen",
+  "type": "module",
+  "main": "server.js",
+
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon --exec babel-node src/server.js"
+  },
+  "dependencies": {
+    "@babel/core": "7.15.4",
+    "@babel/node": "7.15.4",
+    "@babel/preset-env": "7.15.4",
+    "body-parser": "^1.20.5",
+    "dotenv": "10.0.0",
+    "ejs": "^3.1.10",
+    "express": "^4.22.2",
+    "nodemon": "^3.1.14"
+  }
+}
