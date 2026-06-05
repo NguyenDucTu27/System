@@ -6,10 +6,10 @@
   "author": "tu nguyen",
   "type": "module",
   "main": "server.js",
-
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "nodemon --exec babel-node src/server.js"
+    "start": "nodemon --exec babel-node src/server.js",
+    "dev": "vite"
   },
   "dependencies": {
     "@babel/core": "7.15.4",
@@ -20,5 +20,8 @@
     "ejs": "^3.1.10",
     "express": "^4.22.2",
     "nodemon": "^3.1.14"
+  },
+  "devDependencies": {
+    "vite": "^8.0.16"
   }
 }
